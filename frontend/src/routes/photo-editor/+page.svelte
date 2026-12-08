@@ -6,10 +6,10 @@
 </script>
 
 <svelte:head>
-	<title>Photo Editir | JobResultDekho.com</title>
+	<title>Photo Editir | JobResultWale.com</title>
 	<meta
 		name="description"
-		content="Photo Editor JobResultDekho.com for support, queries, and feedback."
+		content="Photo Editor JobResultWale.com for support, queries, and feedback."
 	/>
 </svelte:head>
 <Layout heading={'Photo Editor'} headerBgColor={'bg-indigo-600'}>	

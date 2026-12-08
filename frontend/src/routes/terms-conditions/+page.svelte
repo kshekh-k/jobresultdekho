@@ -5,10 +5,10 @@
 </script>
 
 <svelte:head>
-	<title>Terms & Conditions | JobResultDekho.com</title>
+	<title>Terms & Conditions | JobResultWale.com</title>
 	<meta
 		name="description"
-		content="Terms and Conditions for JobResultDekho.com — jobs, results, admit cards and study material for Indian students."
+		content="Terms and Conditions for JobResultWale.com — jobs, results, admit cards and study material for Indian students."
 	/>
 </svelte:head>
 <Layout heading={'Terms & Conditions'} headerBgColor="bg-sky-800">
@@ -16,8 +16,8 @@
 		<header class="mb-5 bg-white p-5 rounded-xl shadow-md">
 			<h2 class="text-sm text-slate-600">Effective Date: <strong>02 October 2025</strong></h2>
 			<p class="text-sm text-slate-600 mt-1">
-				Contact: <a href="mailto:info@jobresultdekho.com" class="text-sky-800 hover:underline"
-					>info@jobresultdekho.com</a
+				Contact: <a href="mailto:jobresultwaledotcom@gmail.com" class="text-sky-800 hover:underline"
+					>jobresultwaledotcom@gmail.com</a
 				>
 			</p>
 		</header>
@@ -26,7 +26,7 @@
 			<section class="bg-white p-5 rounded-xl shadow-md">
 				<h2 class="text-xl font-medium mb-3">1. Acceptance of Terms</h2>
 				<p class="text-slate-700 leading-relaxed">
-					By accessing and using <strong>JobResultDekho.com</strong>, you agree to abide by these
+					By accessing and using <strong>JobResultWale.com</strong>, you agree to abide by these
 					Terms and Conditions. If you do not agree, please discontinue using the website.
 				</p>
 			</section>
@@ -34,7 +34,7 @@
 			<section class="bg-white p-5 rounded-xl shadow-md">
 				<h2 class="text-xl font-medium mb-3">2. Services</h2>
 				<p class="text-slate-700 leading-relaxed">
-					JobResultDekho.com provides job updates, exam results, admit cards, and study materials
+					JobResultWale.com provides job updates, exam results, admit cards, and study materials
 					for Indian students. While we strive to provide accurate information, we do not guarantee
 					its accuracy, completeness, or timeliness.
 				</p>
@@ -68,7 +68,7 @@
 			<section class="bg-white p-5 rounded-xl shadow-md">
 				<h2 class="text-xl font-medium mb-3">6. Limitation of Liability</h2>
 				<p class="text-slate-700 leading-relaxed">
-					JobResultDekho.com shall not be held liable for any damages resulting from the use or
+					JobResultWale.com shall not be held liable for any damages resulting from the use or
 					inability to use our services, including errors or inaccuracies in information.
 				</p>
 			</section>
@@ -111,8 +111,8 @@
 				<h2 class="text-xl font-medium mb-3">11. Contact</h2>
 				<p class="text-slate-700 leading-relaxed">
 					If you have questions or concerns regarding these Terms, contact us at <a
-						href="mailto:info@jobresultdekho.com"
-						class="text-sky-800 hover:underline">info@jobresultdekho.com</a
+						href="mailto:jobresultwaledotcom@gmail.com"
+						class="text-sky-800 hover:underline">jobresultwaledotcom@gmail.com</a
 					>.
 				</p>
 			</section>

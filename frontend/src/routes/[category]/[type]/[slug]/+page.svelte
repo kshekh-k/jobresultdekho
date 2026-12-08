@@ -279,7 +279,7 @@
 												{data.content.Link_Activate_Message}
 											</p>
 											<a
-												href="https://www.instagram.com/job_resultdekho/"
+												href="https://www.instagram.com/job_resultWale/"
 												rel="nofollow noopener noreferrer external"
 												target="_blank"
 												title={'Join our Instagram'}
@@ -374,7 +374,7 @@
 												{data.content.Link_Activate_Message}
 											</p>
 											<a
-												href="https://www.instagram.com/job_resultdekho/"
+												href="https://www.instagram.com/job_resultWale/"
 												rel="nofollow noopener noreferrer external"
 												target="_blank"
 												title={'Join our Instagram'}
@@ -461,7 +461,7 @@
 								>
 							{:else if data.content.Link_not_available == true}
 								<a
-									href="https://www.instagram.com/job_resultdekho/"
+									href="https://www.instagram.com/job_resultWale/"
 									rel="nofollow noopener noreferrer external"
 									target="_blank"
 									title={'Join our Instagram'}
@@ -536,7 +536,7 @@
 													<p class="text-neutral-600 text-base m-0!">{link.Link_message}</p>
 													<a
 														class="text-red-600 hover:text-indigo-600 font-semibold no-underline text-nowrap"
-														href="https://www.instagram.com/job_resultdekho/"
+														href="https://www.instagram.com/job_resultWale/"
 														rel="nofollow noopener noreferrer external"
 														target="_blank"
 														title="Join our Instagram">Click Here</a
@@ -578,7 +578,7 @@
 									>
 									<td class="sm:px-4 p-2 text-base border border-sky-900 w-1/3"
 										><a
-											href="https://t.me/sarkari_jobresultdekho"
+											href="https://t.me/sarkari_jobresultWale"
 											target="_blank"
 											title="Join WhatsApp Channel"
 											rel="nofollow noopener noreferrer external"

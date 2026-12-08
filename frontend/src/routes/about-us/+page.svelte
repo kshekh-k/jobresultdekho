@@ -5,10 +5,10 @@
 </script>
 
 <svelte:head>
-	<title>About Us | JobResultDekho.com</title>
+	<title>About Us | JobResultWale.com</title>
 	<meta
 		name="description"
-		content="About Us JobResultDekho.com for support, queries, and feedback."
+		content="About Us JobResultWale.com for support, queries, and feedback."
 	/>
 </svelte:head>
  
@@ -21,7 +21,7 @@
 				</p>
 			</Card.Header>
 			<Card.Content class="space-y-5 text-slate-700 leading-relaxed">
-				<p class="text-slate-500"> Welcome to <strong>JobResultDekho.com</strong> — your trusted source for the latest
+				<p class="text-slate-500"> Welcome to <strong>JobResultWale.com</strong> — your trusted source for the latest
 					updates on <span class="font-medium">government jobs, exam results, admit cards, study materials, and career guidance</span
 					>.
 				</p>
@@ -35,7 +35,7 @@
 				</p>
 
 				<p class="text-slate-500">
-					At JobResultDekho.com, we understand how important every update is when you’re preparing
+					At JobResultWale.com, we understand how important every update is when you’re preparing
 					for a government job. That’s why we focus on
 					<span class="font-semibold">timely updates, clear details, and easy access</span>
 					to all the resources you need.
@@ -57,7 +57,7 @@
 				</p>
 
 				<p class="text-slate-500">
-					Thank you for trusting JobResultDekho.com as your go-to resource. We are committed to
+					Thank you for trusting JobResultWale.com as your go-to resource. We are committed to
 					helping you achieve your career goals with the right information at the right time.
 				</p>
 

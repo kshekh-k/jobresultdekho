@@ -7,10 +7,10 @@
 </script>
 
 <svelte:head>
-	<title>Age Calculator | JobResultDekho.com</title>
+	<title>Age Calculator | JobResultWale.com</title>
 	<meta
 		name="description"
-		content="Age Calculator for JobResultDekho.com — jobs, results, admit cards and study material for Indian students."
+		content="Age Calculator for JobResultWale.com — jobs, results, admit cards and study material for Indian students."
 	/>
 </svelte:head>
 

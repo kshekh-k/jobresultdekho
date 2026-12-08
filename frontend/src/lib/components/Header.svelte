@@ -24,10 +24,10 @@
 			<div class="xl:text-xl font-bold text-blue-600 shrink-0 pr-2">
 				<a href="{SITE_URL}" title={SITE_NAME}>
 				<picture>
-					<source srcset="/image/jobresultdekho-icon.svg" media="(max-width:639px)" />
-					<source srcset="/image/jobresultdekho-logo-white.svg" media="(min-width:640px)" />
-					<img src="/image/jobresultdekho-logo-white.svg"
-						alt="Job Result Dekho logo" title="Job Result Dekho logo"
+					<source srcset="/image/jobresultwale-icon.svg" media="(max-width:639px)" />
+					<source srcset="/image/jobresultwale-logo-white.svg" media="(min-width:640px)" />
+					<img src="/image/jobresultwale-logo-white.svg"
+						alt="Job Result Wale logo" title="Job Result Wale logo"
 						class="h-10 sm:h-8 lg:h-10"
 					/>
 				</picture>

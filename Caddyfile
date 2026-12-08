@@ -10,12 +10,12 @@
 }
 
 # ========== PRODUCTION ==========
-jobresultdekho.com {
+jobresultWale.com {
     encode gzip
     reverse_proxy frontend:3000
 }
 
-api.jobresultdekho.com {
+api.jobresultWale.com {
     encode gzip
 
     request_body {
@@ -31,6 +31,6 @@ api.jobresultdekho.com {
 }
 
 # Optional: redirect www → non-www
-www.jobresultdekho.com {
-    redir https://jobresultdekho.com{uri}
+www.jobresultWale.com {
+    redir https://jobresultWale.com{uri}
 }

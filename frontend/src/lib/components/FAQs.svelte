@@ -10,12 +10,12 @@
 	import * as Accordion from '$lib/components/ui/accordion/index.js';
 	export let faqs: FAQItem[] = [
 		{
-			question: 'What is JobResultDekho.com?',
+			question: 'What is JobResultWale.com?',
 			answer:
-				'JobResultDekho.com is a trusted platform where students and job seekers can find the latest government job updates, exam results, admit cards, syllabus, and answer keys—all in one place.'
+				'JobResultWale.com is a trusted platform where students and job seekers can find the latest government job updates, exam results, admit cards, syllabus, and answer keys—all in one place.'
 		},
 		{
-			question: 'Is JobResultDekho.com an official government website?',
+			question: 'Is JobResultWale.com an official government website?',
 			answer:
 				'No, this is not an official government website. It simply provides accurate updates collected from verified and official government sources to help users stay informed.'
 		},
@@ -35,7 +35,7 @@
 				'No account is required. All job updates and exam information can be accessed instantly without signing up.'
 		},
 		{
-			question: 'Is the information on JobResultDekho.com reliable?',
+			question: 'Is the information on JobResultWale.com reliable?',
 			answer:
 				'Yes, information is taken from official government portals. Still, users are encouraged to confirm details on the official recruitment website.'
 		},
@@ -60,13 +60,13 @@
 				'Yes, detailed exam syllabus and pattern are shared to help candidates prepare better and save research time.'
 		},
 		{
-			question: 'How do I apply for a job through JobResultDekho.com?',
+			question: 'How do I apply for a job through JobResultWale.com?',
 			answer:
 				'Each job post includes the official apply link. Users are redirected to the government portal to submit their applications.'
 		},
 		{
 			question: 'Is the website free to use?',
-			answer: 'Yes, JobResultDekho.com is completely free. No hidden charges or subscription fees.'
+			answer: 'Yes, JobResultWale.com is completely free. No hidden charges or subscription fees.'
 		},
 		{
 			question: 'Can I get job updates regularly?',

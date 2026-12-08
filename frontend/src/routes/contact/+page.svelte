@@ -127,11 +127,11 @@ ${JSON.stringify({
 						<h3 class="text-lg font-semibold">Email</h3>
 						<p>
 							<a
-								href="mailto:info@jobresultdekho.com"
-								title="info@jobresultdekho.com"
+								href="mailto:jobresultwaledotcom@gmail.com"
+								title="jobresultwaledotcom@gmail.com"
 								class="text-sky-800 hover:underline"
 							>
-								info@jobresultdekho.com
+								jobresultwaledotcom@gmail.com
 							</a>
 						</p>
 					</div>
@@ -223,7 +223,7 @@ ${JSON.stringify({
 						</label>
 						<label class="flex items-center gap-2 text-slate-500">
 							<input type="checkbox" required class="accent-sky-600 size-4" />
-							<span>I give my consent to JobResultDekho to store my data.</span>
+							<span>I give my consent to JobResultWale to store my data.</span>
 						</label>
 					</div>
 					<Button

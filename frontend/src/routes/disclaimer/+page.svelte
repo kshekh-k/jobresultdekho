@@ -6,10 +6,10 @@
 </script>
 
 <svelte:head>
-	<title>Disclaimer | JobResultDekho.com</title>
+	<title>Disclaimer | JobResultWale.com</title>
 	<meta
 		name="description"
-		content="Disclaimer for JobResultDekho.com — jobs, results, admit cards and study material for Indian students."
+		content="Disclaimer for JobResultWale.com — jobs, results, admit cards and study material for Indian students."
 	/>
 </svelte:head>
 <Layout heading={'Disclaimer'}>
@@ -17,15 +17,15 @@
 		<header class="mb-5 bg-white p-5 rounded-xl shadow-md">
 			<h2 class="text-sm text-slate-600">Effective Date: <strong>02 October 2025</strong></h2>
 			<p class="text-sm text-slate-600 mt-1">
-				Contact: <a href="mailto:info@jobresultdekho.com" class="text-sky-800 hover:underline"
-					>info@jobresultdekho.com</a
+				Contact: <a href="mailto:jobresultwaledotcom@gmail.com" class="text-sky-800 hover:underline"
+					>jobresultwaledotcom@gmail.com</a
 				>
 			</p>
 		</header>
 		<article class="flex flex-col gap-5">
 			<div class="bg-white p-5 rounded-xl shadow-md flex flex-col gap-5">
 				<p>
-					Neither <strong>JobResultDekho.com</strong> nor the respective
+					Neither <strong>JobResultWale.com</strong> nor the respective
 					<strong>Institutions/Universities</strong> are responsible for any inadvertent error that
 					may have crept into the results being published on the website. The results published on
 					the site are meant for <strong>immediate information to the examinees</strong>, and the
@@ -36,7 +36,7 @@
 				<p class="italic text-gray-600">Professional development courses | Student Loan Options</p>
 
 				<p>
-					The information provided on these pages of <strong>JobResultDekho.com</strong> or any
+					The information provided on these pages of <strong>JobResultWale.com</strong> or any
 					other linked pages within this network is <strong>indicative</strong>, and we are
 					<strong>not responsible</strong>, either directly or indirectly, for any errors or
 					inaccuracies. The information displayed here does not carry any
@@ -53,7 +53,7 @@
 				</p>
 
 				<p>
-					<strong>JobResultDekho.com</strong>, its parent company, employees, affiliates,
+					<strong>JobResultWale.com</strong>, its parent company, employees, affiliates,
 					advertisers, or anyone involved in designing, maintaining, or managing these pages are
 					<strong>not responsible</strong> for any errors, omissions, or representations on any of
 					our pages or linked pages. We do not endorse any advertisers appearing on our site. Users
@@ -69,8 +69,8 @@
 
 				<p>
 					If you find any <strong>missing or broken links</strong>, please report them to
-					<a href="mailto:info@jobresultdekho.com" class="text-sky-800 hover:underline">
-						info@jobresultdekho.com
+					<a href="mailto:jobresultwaledotcom@gmail.com" class="text-sky-800 hover:underline">
+						jobresultwaledotcom@gmail.com
 					</a>.
 				</p>
 
@@ -85,8 +85,8 @@
 				<p>
 					If you have any <strong>objections or concerns</strong> regarding the content, or if you
 					notice a serious error, please contact us at
-					<a href="mailto:info@jobresultdekho.com" class="text-sky-800 hover:underline">
-						info@jobresultdekho.com
+					<a href="mailto:jobresultwaledotcom@gmail.com" class="text-sky-800 hover:underline">
+						jobresultwaledotcom@gmail.com
 					</a>
 					—we will review and respond as soon as possible.
 				</p>
@@ -94,13 +94,13 @@
 				<p>
 					If you spot a <strong>typo or an update</strong> that needs to be made, please email us
 					briefly describing the page and the correction. Send your message to
-					<a href="mailto:info@jobresultdekho.com" class="text-sky-800 hover:underline">
-						info@jobresultdekho.com
+					<a href="mailto:jobresultwaledotcom@gmail.com" class="text-sky-800 hover:underline">
+						jobresultwaledotcom@gmail.com
 					</a>, and we will do our best to update it promptly.
 				</p>
 
 				<p>
-					As a final note, please be aware that <strong>JobResultDekho.com</strong> does
+					As a final note, please be aware that <strong>JobResultWale.com</strong> does
 					<strong>not provide any legal warranties</strong>, either directly or indirectly, in any
 					case.
 				</p>

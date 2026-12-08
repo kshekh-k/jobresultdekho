@@ -42,7 +42,7 @@
 		name="description"
 		content={description}
 	/>
-<meta name="keywords" content="government jobs, sarkari naukri, latest government job updates, job result dekho, recruitment notifications, SSC jobs, UPSC jobs, railway jobs, exam results, admit card updates">
+<meta name="keywords" content="government jobs, sarkari naukri, latest government job updates, job result Wale, recruitment notifications, SSC jobs, UPSC jobs, railway jobs, exam results, admit card updates">
 	<meta property="og:site_name" content={SITE_NAME} />
 	<link rel="canonical" href={`${SITE_URL}/blog`} />
 
