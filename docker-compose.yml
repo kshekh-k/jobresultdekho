@@ -107,13 +107,13 @@ services:
       dockerfile: Dockerfile
       args:
         - VITE_API_URL=${API_URL}
-        - VITE_STRAPI_URL=https://api.jobresultdekho.com
-        - VITE_SITE_URL=https://jobresultdekho.com
+        - VITE_STRAPI_URL=https://api.jobresultwale.com
+        - VITE_SITE_URL=https://jobresultwale.com
     environment:
       - NODE_ENV=${NODE_ENV:-production}
       - VITE_API_URL=${API_URL}
-      - VITE_STRAPI_URL=https://api.jobresultdekho.com
-      - VITE_SITE_URL=https://jobresultdekho.com
+      - VITE_STRAPI_URL=https://api.jobresultwale.com
+      - VITE_SITE_URL=https://jobresultwale.com
       # PUBLIC_* vars are resolved at request-time by the Node adapter (not build-time)
       - PUBLIC_GA_ID=${PUBLIC_GA_ID}
       - PUBLIC_GOOGLE_ADS_ID=${PUBLIC_GOOGLE_ADS_ID}
