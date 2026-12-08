@@ -152,11 +152,11 @@
 				: result
 					? ` Sarkari Result Today ${fullYear} – Check Latest Govt Exam Results `
 					: answerkey
-						? `Latest Answer Key ${fullYear} | Govt Exam Answer Key | Sarkari Answer Key - Job Result Dekho`
+						? `Latest Answer Key ${fullYear} | Govt Exam Answer Key | Sarkari Answer Key - Job Result Wale`
 						: syllabus
 							? `Govt Exam Syllabus ${fullYear} - SSC, Railway, Police`
 							: admission
-								? `Admission Form ${fullYear} - Online Application, College & University Admission | JobResultDekho`
+								? `Admission Form ${fullYear} - Online Application, College & University Admission | JobResultWale`
 								: `Latest Govt Updates ${fullYear}`
 	);
 
@@ -169,11 +169,11 @@
 				: result
 					? `Check Sarkari Result Today ${fullYear} for all govt exams. Get latest updates on exam results, scorecard, merit list and direct result links online. `
 					: answerkey
-						? `Check latest govt exam answer key ${fullYear} including SSC, UPSC, रेलवे, बैंक और अन्य परीक्षाओं की official answer key. Download PDF and verify your answers easily at Job Result Dekho. `
+						? `Check latest govt exam answer key ${fullYear} including SSC, UPSC, रेलवे, बैंक और अन्य परीक्षाओं की official answer key. Download PDF and verify your answers easily at Job Result Wale. `
 						: syllabus
 							? `Download updated Sarkari Exam Syllabus ${fullYear} for SSC, Railway, Banking, Police, Defence, UPSC and State-level Govt exams. Access subject-wise syllabus PDFs, exam patterns and preparation guidance.`
 							: admission
-								? `Get latest Admission Form ${fullYear} updates for colleges, universities & entrance exams. Apply online for admission, check eligibility, last date and admission notifications at JobResultDekho. `
+								? `Get latest Admission Form ${fullYear} updates for colleges, universities & entrance exams. Apply online for admission, check eligibility, last date and admission notifications at JobResultWale. `
 								: `Stay updated with the latest Sarkari Naukri, Govt Jobs, Sarkari Result, Admit Cards, Answer Keys, Syllabus and Admission notifications ${fullYear}. Get verified updates, official links and timely information.`
 	);
 

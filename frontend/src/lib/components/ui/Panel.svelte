@@ -46,9 +46,9 @@
 				<div class="relative">
 					<a href={SITE_URL} title={SITE_NAME}>
 						<img
-							src="/image/jobresultdekho-logo-white.svg"
-							alt="Job Result Dekho logo"
-							title="Job Result Dekho logo"
+							src="/image/jobresultWale-logo-white.svg"
+							alt="Job Result Wale logo"
+							title="Job Result Wale logo"
 							class="h-8"
 						/>
 					</a>

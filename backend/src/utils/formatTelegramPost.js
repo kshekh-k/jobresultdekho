@@ -2,7 +2,7 @@
 
 const { buildPostFields, buildPostPath } = require('./postFields');
 
-const SITE_URL = process.env.TELEGRAM_SITE_URL || 'https://jobresultdekho.com';
+const SITE_URL = process.env.TELEGRAM_SITE_URL || 'https://jobresultWale.com';
 
 function escapeHtml(str = '') {
   return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

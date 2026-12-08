@@ -1,4 +1,4 @@
-# JobResultDekho Project
+# JobResultWale Project
 
 A centralised Docker setup for XYResults with a Svelte frontend and Strapi backend.
 
@@ -30,12 +30,14 @@ A centralised Docker setup for XYResults with a Svelte frontend and Strapi backe
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone <repository-url>
-   cd jobresultdekho
+   cd jobresultWale
    ```
 
 2. Start the application:
+
    ```bash
    ./scripts/start.sh
    ```
@@ -85,11 +87,13 @@ xyresults/
 The frontend is built with Svelte, TypeScript, and Tailwind CSS. To develop the frontend:
 
 1. Navigate to the frontend directory:
+
    ```bash
    cd frontend
    ```
 
 2. Install dependencies:
+
    ```bash
    yarn install
    ```
@@ -104,22 +108,26 @@ The frontend is built with Svelte, TypeScript, and Tailwind CSS. To develop the 
 The backend is built with Strapi 5. To develop the backend:
 
 1. Navigate to the backend directory:
+
    ```bash
    cd backend
    ```
 
 2. Install dependencies:
+
    ```bash
    yarn install
    ```
 
 3. Start the development server:
+
    ```bash
    yarn develop
    yarn develop --no-watch-admin
    ```
 
 4. Generate STRAPI_API_TOKEN_SALT & STRAPI_TOKEN_SALT and configure backend/.env
+
    ```bash
    node -e "console.log(require('crypto').randomBytes(16).toString('base64'))"
    ```
@@ -128,25 +136,26 @@ The backend is built with Strapi 5. To develop the backend:
    ```bash
    node -e "console.log([require('crypto').randomBytes(32).toString('hex'), require('crypto').randomBytes(32).toString('hex')])"
    ```
-5. To resolve frontend "upgrade required" error
+6. To resolve frontend "upgrade required" error
    ```bash
    cd frontend
    yarn dev --host 0.0.0.0 --port 5173
    ```
+
 ### Database dump
 
-1. Project dump on Server   
+1. Project dump on Server  
    docker exec -t xyresults-postgres-1 pg_dump -U xyresults_user -d xyresults -F c > db.dump
-  
+
 2. Download locally
-   scp root@148.135.137.104:JobResultDekho/db.dump ./db.dump
+   scp root@148.135.137.104:JobResultWale/db.dump ./db.dump
 
 3. Donload PostgreSQL
    https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
 
 4. Import local ststem
    pg_restore --clean --if-exists -h postgres -U xyresults-postgres-1 -d xyresults db.dump
-   
+
 ## Category Content Type
 
 The Strapi backend includes a Category content type with the following fields:

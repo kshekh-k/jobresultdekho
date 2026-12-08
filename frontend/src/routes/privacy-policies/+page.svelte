@@ -4,10 +4,10 @@
 </script>
 
 <svelte:head>
-	<title>Privacy Policy | JobResultDekho.com</title>
+	<title>Privacy Policy | JobResultWale.com</title>
 	<meta
 		name="description"
-		content="Privacy Policy for JobResultDekho.com — jobs, results, admit cards and study material for Indian students."
+		content="Privacy Policy for JobResultWale.com — jobs, results, admit cards and study material for Indian students."
 	/>
 </svelte:head>
 <Layout heading={'Privacy Policy'}>
@@ -15,8 +15,8 @@
 		<header class="mb-5 bg-white p-5 rounded-xl shadow-md">
 			<h2 class="text-sm text-slate-600">Effective Date: <strong>02 October 2025</strong></h2>
 			<p class="text-sm text-slate-600 mt-1">
-				Contact: <a href="mailto:info@jobresultdekho.com" class="text-sky-800 hover:underline"
-					>info@jobresultdekho.com</a
+				Contact: <a href="mailto:jobresultwaledotcom@gmail.com" class="text-sky-800 hover:underline"
+					>jobresultwaledotcom@gmail.com</a
 				>
 			</p>
 		</header>
@@ -25,9 +25,9 @@
 			<section class="bg-white p-5 rounded-xl shadow-md">
 				<h2 class="text-xl font-medium mb-3">1. Introduction</h2>
 				<p class="text-slate-700 leading-relaxed">
-					At <strong>JobResultDekho.com</strong>, we value and respect your privacy. This Privacy
+					At <strong>JobResultWale.com</strong>, we value and respect your privacy. This Privacy
 					Policy explains how we collect, use, and protect information when you visit or use our
-					website. By accessing JobResultDekho.com you agree to the practices described in this
+					website. By accessing JobResultWale.com you agree to the practices described in this
 					policy.
 				</p>
 			</section>
@@ -61,7 +61,7 @@
 			<section class="bg-white p-5 rounded-xl shadow-md">
 				<h2 class="text-xl font-medium mb-3">4. Cookies &amp; Advertising</h2>
 				<p class="text-slate-700 leading-relaxed">
-					JobResultDekho.com uses essential cookies required for basic site operation. Optional
+					JobResultWale.com uses essential cookies required for basic site operation. Optional
 					analytics and advertising cookies are enabled only after your consent and can be changed
 					from the consent banner choices.
 				</p>
@@ -117,8 +117,8 @@
 					The site is designed for students and job aspirants aged 13 and above. We do not knowingly
 					collect personal information from children under 13. If you believe we may have collected
 					such data, contact us at <a
-						href="mailto:info@jobresultdekho.com"
-						class="text-sky-800 hover:underline">info@jobresultdekho.com</a
+						href="mailto:jobresultwaledotcom@gmail.com"
+						class="text-sky-800 hover:underline">jobresultwaledotcom@gmail.com</a
 					> and we will remove it.
 				</p>
 			</section>
@@ -128,8 +128,8 @@
 				<p class="text-slate-700 leading-relaxed">
 					You can request to access, correct or delete your personal information, and opt out of
 					promotional emails. Contact us at <a
-						href="mailto:info@jobresultdekho.com"
-						class="text-sky-800 hover:underline">info@jobresultdekho.com</a
+						href="mailto:jobresultwaledotcom@gmail.com"
+						class="text-sky-800 hover:underline">jobresultwaledotcom@gmail.com</a
 					>.
 				</p>
 			</section>
@@ -146,8 +146,8 @@
 				<h2 class="text-xl font-medium mb-3">11. Contact</h2>
 				<p class="text-slate-700 leading-relaxed">
 					If you have questions or concerns, reach us at <a
-						href="mailto:info@jobresultdekho.com"
-						class="text-sky-800 hover:underline">info@jobresultdekho.com</a
+						href="mailto:jobresultwaledotcom@gmail.com"
+						class="text-sky-800 hover:underline">jobresultwaledotcom@gmail.com</a
 					>.
 				</p>
 			</section>

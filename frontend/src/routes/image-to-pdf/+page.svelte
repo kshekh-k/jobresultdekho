@@ -6,10 +6,10 @@
 </script>
 
 <svelte:head>
-	<title>Image to PDF | JobResultDekho.com</title>
+	<title>Image to PDF | JobResultWale.com</title>
 	<meta
 		name="description"
-		content="Image to PDF JobResultDekho.com for support, queries, and feedback."
+		content="Image to PDF JobResultWale.com for support, queries, and feedback."
 	/>
 </svelte:head>
 <Layout heading={'Image to PDF'}ss headerBgColor={'bg-indigo-600'}>	

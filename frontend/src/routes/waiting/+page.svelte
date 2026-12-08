@@ -26,8 +26,8 @@
  
 </script>
 <svelte:head>
-  <title>Waiting | JobResultDekho.com</title>
-  <meta name="description" content="Welecom to JobResultDekho, explore for jobs, results, admit cards and study material for Indian students." />
+  <title>Waiting | JobResultWale.com</title>
+  <meta name="description" content="Welecom to JobResultWale, explore for jobs, results, admit cards and study material for Indian students." />
 </svelte:head>
 <ArchiveWatintingContent heading="Waiting" headerBgColor="bg-emerald-900" {latestAdmissions} {latestAdmitCards} {latestAnswerKeys} {latestJobs} {latestResults} {latestSyllabus} {categoryTree} />
  
